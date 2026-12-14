@@ -1,4 +1,4 @@
-![😁](img/Pulp-Phasepunk_xD.png)
+![😁](img/gruba_faza.png)
 
 ---
 
